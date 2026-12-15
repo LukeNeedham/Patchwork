@@ -48,10 +48,6 @@ Like all my apps, it follows the shared architecture and conventions (single act
 The collage layouts are trees of boxes and splits (`CollageLayoutTree.kt`, starting points in `CollageLayouts.kt`),
 edited on the canvas in `LayoutEditor.kt` and rendered for export by `CollageRenderer.kt`.
 
-## Contributing
-
-Branch from `main`, make the change, and open a pull request. CI must be green before it is merged.
-
 ## License
 
 Apache 2.0. See [LICENSE](LICENSE).
