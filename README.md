@@ -48,6 +48,10 @@ Like all my apps, it follows the shared architecture and conventions (single act
 The collage layouts are trees of boxes and splits (`CollageLayoutTree.kt`, starting points in `CollageLayouts.kt`),
 edited on the canvas in `LayoutEditor.kt` and rendered for export by `CollageRenderer.kt`.
 
+## Wishlist
+
+What is wanted next is in the [wishlist](https://github.com/LukeNeedham/Patchwork/tree/main/wishlist), one Markdown file per idea.
+
 ## License
 
 Apache 2.0. See [LICENSE](LICENSE).
