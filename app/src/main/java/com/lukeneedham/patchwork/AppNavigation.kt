@@ -8,6 +8,8 @@ import androidx.navigation3.runtime.NavKey
 import androidx.navigation3.runtime.rememberNavBackStack
 import androidx.navigation3.runtime.rememberSaveableStateHolderNavEntryDecorator
 import androidx.navigation3.ui.NavDisplay
+import com.lukeneedham.common.ui.navBackTransition
+import com.lukeneedham.common.ui.navForwardTransition
 
 /** Owns the back stack and the [NavDisplay]. Called only by [Root]. */
 @Composable
@@ -21,6 +23,9 @@ fun AppNavigation() {
             rememberViewModelStoreNavEntryDecorator(),
         ),
         onBack = { backStack.removeLastOrNull() },
+        transitionSpec = navForwardTransition(),
+        popTransitionSpec = navBackTransition(),
+        predictivePopTransitionSpec = navBackTransition(),
         entryProvider = { key -> routeEntryProvider(backStack, key) },
     )
 }
