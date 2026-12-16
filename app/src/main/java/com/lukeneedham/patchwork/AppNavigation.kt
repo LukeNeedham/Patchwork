@@ -10,6 +10,7 @@ import androidx.navigation3.runtime.rememberSaveableStateHolderNavEntryDecorator
 import androidx.navigation3.ui.NavDisplay
 import com.lukeneedham.common.ui.navBackTransition
 import com.lukeneedham.common.ui.navForwardTransition
+import com.lukeneedham.common.ui.navPredictiveBackTransition
 
 /** Owns the back stack and the [NavDisplay]. Called only by [Root]. */
 @Composable
@@ -25,7 +26,7 @@ fun AppNavigation() {
         onBack = { backStack.removeLastOrNull() },
         transitionSpec = navForwardTransition(),
         popTransitionSpec = navBackTransition(),
-        predictivePopTransitionSpec = navBackTransition(),
+        predictivePopTransitionSpec = navPredictiveBackTransition(),
         entryProvider = { key -> routeEntryProvider(backStack, key) },
     )
 }
