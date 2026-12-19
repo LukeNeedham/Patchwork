@@ -12,13 +12,13 @@ import com.lukeneedham.common.ui.DebugTheme
 @Immutable
 data class AppThemeValues(
     val background: Color,
-    val onBackground: Color,
-    val surface: Color,
-    val onSurface: Color,
-    val primary: Color,
-    val onPrimary: Color,
-    val outline: Color,
-    val error: Color,
+    val textPrimary: Color,
+    val card: Color,
+    val onCard: Color,
+    val accent: Color,
+    val onAccent: Color,
+    val border: Color,
+    val failed: Color,
     val warning: Color,
     val fontFamily: FontFamily,
 )
@@ -30,13 +30,13 @@ fun AppTheme(content: @Composable () -> Unit) {
     CompositionLocalProvider(
         LocalAppTheme provides AppThemeValues(
             background = Dark900,
-            onBackground = White,
-            surface = Surface,
-            onSurface = White,
-            primary = Pink500,
-            onPrimary = White,
-            outline = Subtle,
-            error = Color(0xFFFF6B6B),
+            textPrimary = White,
+            card = Surface,
+            onCard = White,
+            accent = Pink500,
+            onAccent = White,
+            border = Subtle,
+            failed = Color(0xFFFF6B6B),
             warning = Color(0xFFFECE00),
             fontFamily = FontFamily.Default,
         ),
@@ -48,16 +48,16 @@ object AppTheme {
     val current: AppThemeValues @Composable get() = LocalAppTheme.current
 }
 
-/** How the shared library's pages (debug, logs, crashes) look, so they match the app. */
+/** How the shared library's pages (debug, logs, crashes) look, so they match the app. The library names its colours for Material slots, the app does not: this is the one place that translates. */
 fun AppThemeValues.toDebugTheme() = DebugTheme(
     background = background,
-    onBackground = onBackground,
-    surface = surface,
-    onSurface = onSurface,
-    primary = primary,
-    onPrimary = onPrimary,
-    outline = outline,
-    error = error,
+    onBackground = textPrimary,
+    surface = card,
+    onSurface = onCard,
+    primary = accent,
+    onPrimary = onAccent,
+    outline = border,
+    error = failed,
     warning = warning,
     fontFamily = fontFamily,
 )
