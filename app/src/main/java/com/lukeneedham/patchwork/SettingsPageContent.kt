@@ -31,7 +31,7 @@ internal fun SettingsPageContent(onBack: () -> Unit, onOpenDebug: () -> Unit) {
     Column(
         modifier = Modifier
             .fillMaxSize()
-            .background(theme.background)
+            .background(theme.colors.background)
             .systemBarsPadding(),
     ) {
         Row(
@@ -46,10 +46,10 @@ internal fun SettingsPageContent(onBack: () -> Unit, onOpenDebug: () -> Unit) {
                     .clickable(role = Role.Button, onClickLabel = "Back", onClick = onBack),
                 contentAlignment = Alignment.Center,
             ) {
-                Text("←", color = theme.textPrimary, fontSize = 22.sp)
+                Text("←", color = theme.colors.textPrimary, fontSize = 22.sp)
             }
             Spacer(Modifier.width(8.dp))
-            Text("Settings", color = theme.textPrimary, fontSize = 22.sp, fontWeight = FontWeight.Bold)
+            Text("Settings", color = theme.colors.textPrimary, fontSize = 22.sp, fontWeight = FontWeight.Bold)
         }
         Column(
             modifier = Modifier
