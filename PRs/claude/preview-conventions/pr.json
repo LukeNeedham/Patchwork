@@ -1,0 +1,9 @@
+{
+  "type": "llm",
+  "session": "https://claude.ai/code/session_011Hqj24of7Nv1ZrmzeAA3bW",
+  "description": "The three previews that were not wrapped in `AppTheme` now are: the two screenshot previews in `screenshot/CollageEditorPage.kt` and `Preview` in `CollageEditorPageContent.kt`. The `conventions` job's `preview-app-theme` rule failed on all three.\n\nPreviews and screenshots only: nothing changes in the app.",
+  "testing": [
+    "Nothing in the installed app changes, because only previews and the README screenshots are touched: check that the `conventions` job of this PR passes.",
+    "Open `docs/screenshots/` in this PR and check that the screenshots of the collage editor still show the editor with its photos and with no photos, with the same colours as before."
+  ]
+}
