@@ -358,16 +358,18 @@ internal fun CollageEditorPageContent(
 @Preview
 @Composable
 private fun Preview() {
-    CollageEditorPageContent(
-        state = CollageEditorUiState.initial(),
-        onTemplateSelect = {},
-        onTreeChange = {},
-        onRequestPhoto = {},
-        onAssignPhoto = { _, _ -> },
-        onRequestAddToPool = {},
-        onBorderPxChange = {},
-        onBorderStyleChange = {},
-        onSave = {},
-        onOpenSettings = {},
-    )
+    AppTheme {
+        CollageEditorPageContent(
+            state = CollageEditorUiState.initial(),
+            onTemplateSelect = {},
+            onTreeChange = {},
+            onRequestPhoto = {},
+            onAssignPhoto = { _, _ -> },
+            onRequestAddToPool = {},
+            onBorderPxChange = {},
+            onBorderStyleChange = {},
+            onSave = {},
+            onOpenSettings = {},
+        )
+    }
 }
