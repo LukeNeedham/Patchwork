@@ -46,10 +46,10 @@ internal fun SettingsPageContent(onBack: () -> Unit, onOpenDebug: () -> Unit) {
                     .clickable(role = Role.Button, onClickLabel = "Back", onClick = onBack),
                 contentAlignment = Alignment.Center,
             ) {
-                Text("←", color = theme.colors.textPrimary, fontSize = 22.sp)
+                Text("←", color = theme.colors.text, fontSize = 22.sp)
             }
             Spacer(Modifier.width(8.dp))
-            Text("Settings", color = theme.colors.textPrimary, fontSize = 22.sp, fontWeight = FontWeight.Bold)
+            Text("Settings", color = theme.colors.text, fontSize = 22.sp, fontWeight = FontWeight.Bold)
         }
         Column(
             modifier = Modifier

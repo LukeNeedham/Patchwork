@@ -5,12 +5,18 @@ import androidx.compose.ui.graphics.Color
 /** The one look of the app: it is dark. */
 internal val DarkColors = AppThemeValues.Colors(
     background = Dark900,
-    textPrimary = White,
-    card = Surface,
-    onCard = White,
-    accent = Pink500,
-    onAccent = White,
+    text = White,
+    card = AppThemeValues.Colors.Card(
+        background = Surface,
+        text = White,
+    ),
+    accent = AppThemeValues.Colors.Accent(
+        background = Pink500,
+        text = White,
+    ),
     border = Subtle,
-    failed = Color(0xFFFF6B6B),
-    warning = Color(0xFFFECE00),
+    status = AppThemeValues.Colors.Status(
+        failed = Color(0xFFFF6B6B),
+        warning = Color(0xFFFECE00),
+    ),
 )

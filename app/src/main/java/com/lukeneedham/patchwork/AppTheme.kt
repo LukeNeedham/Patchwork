@@ -26,13 +26,13 @@ object AppTheme {
 /** How the shared library's pages (debug, logs, crashes) look, so they match the app. The library names its colours for Material slots, the app does not: this is the one place that translates. */
 fun AppThemeValues.toDebugTheme() = DebugTheme(
     background = colors.background,
-    onBackground = colors.textPrimary,
-    surface = colors.card,
-    onSurface = colors.onCard,
-    primary = colors.accent,
-    onPrimary = colors.onAccent,
+    onBackground = colors.text,
+    surface = colors.card.background,
+    onSurface = colors.card.text,
+    primary = colors.accent.background,
+    onPrimary = colors.accent.text,
     outline = colors.border,
-    error = colors.failed,
-    warning = colors.warning,
+    error = colors.status.failed,
+    warning = colors.status.warning,
     fontFamily = typefaces.body,
 )
