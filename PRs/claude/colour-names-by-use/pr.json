@@ -1,0 +1,9 @@
+{
+  "type": "llm",
+  "session": "https://claude.ai/code/session_011Hqj234TYYkr7pnEE7WPzK",
+  "description": "Names the colours of the app theme for their use and groups the ones that belong together, as the Theme convention of ci-workflows asks (`docs/app-conventions.md`, *Theme*, see ci-workflows PR #118). Only names and nesting change, no value does.\n\n- Before: names of Material slots. Now, grouped: `onBackground` is `text` (the only text colour, so it stays flat), `surface` and `onSurface` are `card.background` and `card.text`, `primary` and `onPrimary` are `accent.background` and `accent.text`, `error` and `warning` are `status.failed` and `status.warning`, `outline` is `border`. `background` stays flat.\n- The colours are `AppThemeValues.Colors`, with the nested classes `Card`, `Accent` and `Status`, built in `DarkColors.kt` (the app has one look); the typeface is `AppThemeValues.Typefaces.body`. Reads are `AppTheme.current.colors.card.text` and so on.\n- `toDebugTheme()` is the one place that translates the app's names to the slot names of the library's `DebugTheme`.\n- The settings page reads the new names.\n\nThe look should not change. The Kotlin was not compiled here, so the build on CI is the test.",
+  "testing": [
+    "Open Settings and check that the page background, the back arrow and the title look as before.",
+    "Open the debug pages (logs, crashes) and check that their colours still match the app."
+  ]
+}
